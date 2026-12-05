@@ -13,3 +13,5 @@ As the servers which are on local can be connected to the clients both local and
 
 To add our local mcp server on claude desktop or any mcp client use the below command:
     uv run fastmcp install claude-desktop main.py
+
+[![M8ven Score](https://m8ven.ai/badge/mcp/rajeshsahoo2002/expense-tracker-mcp-server)](https://m8ven.ai/mcp/rajeshsahoo2002/expense-tracker-mcp-server?s=readme)
